@@ -1,6 +1,9 @@
 #include "myclass.h"
+#include <iostream>
+using namespace std;
 
 MyClass::MyClass() {
+  cout << "Constructer" << endl;
 }
 
 MyClass::MyClass(int x_) { 
